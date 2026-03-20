@@ -14,6 +14,7 @@ Antes de comenzar, asegúrate de tener instalado:
 -Node.js
 -Docker (opcional, para la base de datos)
 -Un gestor de paquetes (NPM o PNPM)
+
 ⚙️ Configuración e InstalaciónClonar el repositorio:
 -git clone https://github.com/tu-usuario/tu-proyecto-backend.git
 -cd tu-proyecto-backend
@@ -25,9 +26,11 @@ Levantar la Base de Datos (Docker):
 -docker-compose up -d
 Ejecutar Migraciones:
 -npx prisma migrate dev
+
 🚀 EjecuciónDesarrolloPara ejecutar el servidor con recarga automática (Hot Reload):Bashnpm run dev
 ProducciónPara compilar a JavaScript y ejecutar el código optimizado:Bashnpm run build
 npm start
+
 📁 Estructura del ProyectoPlaintextsrc/
 ├── config/          # Configuraciones globales (DB, variables de entorno)
 ├── controllers/     # Lógica de manejo de peticiones HTTP
