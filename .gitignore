@@ -1,0 +1,18 @@
+# Dependencias
+node_modules/
+dist/
+build/
+
+# Variables de entorno (SEGURIDAD)
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# SO y Editores
+.DS_Store
+.vscode/
+package-lock.json
+package.json
