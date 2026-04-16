@@ -22,8 +22,6 @@ Instalar dependencias:
 -npm install
 Variables de Entorno:
 -Copia el archivo de ejemplo y configura tus credenciales:Bashcp .env.example .env
-Levantar la Base de Datos (Docker):
--docker-compose up -d
 Ejecutar Migraciones:
 -npx prisma migrate dev
 
