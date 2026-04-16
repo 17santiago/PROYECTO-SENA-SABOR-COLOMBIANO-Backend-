@@ -27,7 +27,7 @@ Levantar la Base de Datos (Docker):
 Ejecutar Migraciones:
 -npx prisma migrate dev
 
-🚀 EjecuciónDesarrolloPara ejecutar el servidor con recarga automática (Hot Reload):Bashnpm run dev
+🚀 Ejecución Desarrollo Para ejecutar el servidor con recarga automática (Hot Reload):Bashnpm run dev
 ProducciónPara compilar a JavaScript y ejecutar el código optimizado:Bashnpm run build
 npm start
 
@@ -37,8 +37,7 @@ npm start
 ├── middlewares/     # Funciones intermedias (Auth, Error Handling)
 ├── types/          # Definición de tipos
 ├── routes/          # Definición de endpoints
-├── services/        # Lógica de negocio pura
-├── utils/           # Funciones de ayuda y constantes
+├── uploads/         # imagenes de las recetas / usuarios
 └── app.ts           # Entrada principal de la aplicación
 └── server.ts        # Servidor
 
